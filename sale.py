@@ -388,6 +388,18 @@ class SaleRuleCondition(ModelSQL, ModelView):
     def apply_not_multiple(self, value):
         return operator.mod(value, self.quantity) != 0
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.product:
+            parts.append(self.product.rec_name)
+        if self.quantity is not None:
+            parts.append(str(self.quantity))
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('product.rec_name', *clause[1:])]
+
 
 class SaleLine(metaclass=PoolMeta):
     __name__ = 'sale.line'

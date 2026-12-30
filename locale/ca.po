@@ -292,3 +292,19 @@ msgstr "Hora"
 msgctxt "view:sale.sale:"
 msgid "Apply Rules"
 msgstr "Aplica regles"
+
+msgctxt "model:ir.message,text:sale_forbidden"
+msgid "You cannot make this sale because of %(message)s."
+msgstr "No pots fer aquesta venda a causa de %(message)s."
+
+msgctxt "model:sale.rule,string:"
+msgid "Sale Rule"
+msgstr "Regla de venda"
+
+msgctxt "model:sale.rule.action,string:"
+msgid "Sale Rule Action"
+msgstr "Acció de regla de venda"
+
+msgctxt "model:sale.rule.condition,string:"
+msgid "Sale Rule Condition"
+msgstr "Condició de regla de venda"
